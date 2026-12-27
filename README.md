@@ -1,3 +1,8 @@
+## Incoming group rates and daily collection
+Open Reports after unlocking with the phone PIN/password. Enter the exact WhatsApp Business group title, consent to capture, save settings and grant notification access in Android settings. Supported notifications create encrypted local inbox items and review candidates. Missing grade/date must be completed before approval. Select daily research to schedule public-source collection and report generation around 18:00 Pakistan time. Add commodity starts with sarson and supports owner-added IDs. Listen/Stop uses installed offline speech voices.
+
+Current public-source research collects dated Google News RSS headlines. Empty results remain unavailable. Headline search does not establish an official all-mandi numeric rate. No paid AI key is needed by this collection path. See docs/COMPOSE-AUTOMATION.md for scope and actual verification.
+
 # Malik Oil · Android Market Workspace
 
 A Kotlin and Jetpack Compose oilseed market workspace with price history, reviewable rate observations, movement-alert policies, research and local reporting. Production Firebase, device acceptance and live integrations remain subject to project setup and verification.
@@ -36,7 +41,7 @@ A Kotlin and Jetpack Compose oilseed market workspace with price history, review
 Run Gradle to compile the debug APK:
 
 ```bash
-gradle :app:assembleDebug
+./gradlew :app:testDebugUnitTest :app:assembleDebug :app:lintDebug
 ```
 
 The compiled APK will be generated at:
